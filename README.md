@@ -65,7 +65,7 @@ You'll need **OS X 10.11 El Capitan** and **Xcode 7.3.1**, on an Intel Mac of th
 2. Open `MedoDelirioMonarch.xcodeproj`.
 3. Pick an iPhone or iPad simulator and press **Run**.
 
-So far it has only run in the simulator. If you still have an iPhone on iOS 9 in a drawer, I'd love to know how it goes.
+It also runs on an emulated iPhone 5 with iOS 10.3.4, thanks to [Light Touch](https://samhenri.gold/lighttouch/). It hasn't met a real iPhone yet, so if you still have one on iOS 9 or 10 in a drawer, I'd love to know how it goes.
 
 It's built on a virtual El Capitan Mac running on Apple silicon, thanks to [Virtual Intel Mac](https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon).
 
