@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="10117" systemVersion="15G31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="tAb-Mn-001">
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="10085"/>
+    </dependencies>
+    <scenes>
+        <!--Tab Bar Controller-->
+        <scene sceneID="sCn-Mn-001">
+            <objects>
+                <tabBarController id="tAb-Mn-001" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" id="tAb-Mn-002">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="49"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="nAv-Vr-001" kind="relationship" relationship="viewControllers" id="tAb-Mn-003"/>
+                        <segue destination="nAv-Rc-001" kind="relationship" relationship="viewControllers" id="tAb-Mn-004"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fRs-Mn-001" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="0" y="0"/>
+        </scene>
+        <!--Vírgulas-->
+        <scene sceneID="sCn-Vr-001">
+            <objects>
+                <navigationController id="nAv-Vr-001" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Vírgulas" image="Virgulas" id="nAv-Vr-004"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="nAv-Vr-002">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="vRg-Vr-001" kind="relationship" relationship="rootViewController" id="nAv-Vr-003"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fRs-Vr-001" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="750" y="-360"/>
+        </scene>
+        <!--Sounds View Controller-->
+        <scene sceneID="sCn-Vr-002">
+            <objects>
+                <tableViewController id="vRg-Vr-001" customClass="SoundsViewController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="vTb-Vr-002">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <connections>
+                            <outlet property="dataSource" destination="vRg-Vr-001" id="vTb-Ds-901"/>
+                            <outlet property="delegate" destination="vRg-Vr-001" id="vTb-Dl-902"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" title="Vírgulas" id="vRg-Vr-003">
+                        <barButtonItem key="rightBarButtonItem" title="Ordenar" id="vRg-Vr-004">
+                            <connections>
+                                <action selector="showSortOptions:" destination="vRg-Vr-001" id="vRg-Vr-005"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="sortButton" destination="vRg-Vr-004" id="vRg-Vr-006"/>
+                    </connections>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fRs-Vr-002" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1450" y="-360"/>
+        </scene>
+        <!--Reações-->
+        <scene sceneID="sCn-Rc-001">
+            <objects>
+                <navigationController id="nAv-Rc-001" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Reações" image="Reactions" id="nAv-Rc-004"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="nAv-Rc-002">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="rCs-Rc-001" kind="relationship" relationship="rootViewController" id="nAv-Rc-003"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fRs-Rc-001" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="750" y="360"/>
+        </scene>
+        <!--Reactions View Controller-->
+        <scene sceneID="sCn-Rc-002">
+            <objects>
+                <collectionViewController id="rCs-Rc-001" customClass="ReactionsViewController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
+                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" id="rCl-Rc-002">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="12" minimumInteritemSpacing="12" id="rCs-Rc-003">
+                            <size key="itemSize" width="140" height="100"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                        <cells/>
+                        <connections>
+                            <outlet property="dataSource" destination="rCs-Rc-001" id="rCs-Rc-004"/>
+                            <outlet property="delegate" destination="rCs-Rc-001" id="rCs-Rc-005"/>
+                        </connections>
+                    </collectionView>
+                    <navigationItem key="navigationItem" title="Reações" id="rCs-Rc-006"/>
+                    <connections>
+                        <segue destination="rCn-Rc-001" kind="show" identifier="showReaction" id="rCs-Rc-007"/>
+                    </connections>
+                </collectionViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fRs-Rc-002" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1450" y="360"/>
+        </scene>
+        <!--Reaction View Controller-->
+        <scene sceneID="sCn-Rc-003">
+            <objects>
+                <tableViewController id="rCn-Rc-001" customClass="ReactionViewController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="rTb-Rc-002">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <connections>
+                            <outlet property="dataSource" destination="rCn-Rc-001" id="rTb-Ds-901"/>
+                            <outlet property="delegate" destination="rCn-Rc-001" id="rTb-Dl-902"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" id="rCn-Rc-003"/>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fRs-Rc-003" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2150" y="360"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="Reactions" width="26" height="26"/>
+        <image name="Virgulas" width="26" height="26"/>
+    </resources>
+</document>
