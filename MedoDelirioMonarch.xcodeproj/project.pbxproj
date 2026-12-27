@@ -23,6 +23,22 @@
 		AD0E9B1F2F0A000000A5F1E9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AD0E9B1E2F0A000000A5F1E9 /* Main.storyboard */; };
 		AD0E9B212F0A000000A5F1E9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AD0E9B202F0A000000A5F1E9 /* Assets.xcassets */; };
 		AD0E9B232F0A000000A5F1E9 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AD0E9B222F0A000000A5F1E9 /* LaunchScreen.storyboard */; };
+		AD0E9B352F0A000000A5F1E9 /* Episode.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B342F0A000000A5F1E9 /* Episode.swift */; };
+		AD0E9B372F0A000000A5F1E9 /* Search.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B362F0A000000A5F1E9 /* Search.swift */; };
+		AD0E9B392F0A000000A5F1E9 /* EpisodePlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B382F0A000000A5F1E9 /* EpisodePlayer.swift */; };
+		AD0E9B3B2F0A000000A5F1E9 /* EpisodeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B3A2F0A000000A5F1E9 /* EpisodeStore.swift */; };
+		AD0E9B3D2F0A000000A5F1E9 /* FeedParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B3C2F0A000000A5F1E9 /* FeedParser.swift */; };
+		AD0E9B3F2F0A000000A5F1E9 /* PodcastClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B3E2F0A000000A5F1E9 /* PodcastClient.swift */; };
+		AD0E9B412F0A000000A5F1E9 /* SystemControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B402F0A000000A5F1E9 /* SystemControls.swift */; };
+		AD0E9B432F0A000000A5F1E9 /* EpisodeCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B422F0A000000A5F1E9 /* EpisodeCell.swift */; };
+		AD0E9B452F0A000000A5F1E9 /* EpisodeDescriptionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B442F0A000000A5F1E9 /* EpisodeDescriptionViewController.swift */; };
+		AD0E9B472F0A000000A5F1E9 /* EpisodesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B462F0A000000A5F1E9 /* EpisodesViewController.swift */; };
+		AD0E9B492F0A000000A5F1E9 /* MiniPlayerContainerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B482F0A000000A5F1E9 /* MiniPlayerContainerController.swift */; };
+		AD0E9B4B2F0A000000A5F1E9 /* MiniPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B4A2F0A000000A5F1E9 /* MiniPlayerView.swift */; };
+		AD0E9B4D2F0A000000A5F1E9 /* NowPlayingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B4C2F0A000000A5F1E9 /* NowPlayingViewController.swift */; };
+		AD0E9B4F2F0A000000A5F1E9 /* PlayPauseButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B4E2F0A000000A5F1E9 /* PlayPauseButton.swift */; };
+		AD0E9B512F0A000000A5F1E9 /* TabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B502F0A000000A5F1E9 /* TabBarController.swift */; };
+		AD0E9B532F0A000000A5F1E9 /* UITableViewController+Loading.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0E9B522F0A000000A5F1E9 /* UITableViewController+Loading.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -44,6 +60,22 @@
 		AD0E9B222F0A000000A5F1E9 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		AD0E9B242F0A000000A5F1E9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AD0E9B252F0A000000A5F1E9 /* MedoDelirioMonarch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MedoDelirioMonarch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD0E9B342F0A000000A5F1E9 /* Episode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Episode.swift; sourceTree = "<group>"; };
+		AD0E9B362F0A000000A5F1E9 /* Search.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Search.swift; sourceTree = "<group>"; };
+		AD0E9B382F0A000000A5F1E9 /* EpisodePlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpisodePlayer.swift; sourceTree = "<group>"; };
+		AD0E9B3A2F0A000000A5F1E9 /* EpisodeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpisodeStore.swift; sourceTree = "<group>"; };
+		AD0E9B3C2F0A000000A5F1E9 /* FeedParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedParser.swift; sourceTree = "<group>"; };
+		AD0E9B3E2F0A000000A5F1E9 /* PodcastClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PodcastClient.swift; sourceTree = "<group>"; };
+		AD0E9B402F0A000000A5F1E9 /* SystemControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemControls.swift; sourceTree = "<group>"; };
+		AD0E9B422F0A000000A5F1E9 /* EpisodeCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpisodeCell.swift; sourceTree = "<group>"; };
+		AD0E9B442F0A000000A5F1E9 /* EpisodeDescriptionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpisodeDescriptionViewController.swift; sourceTree = "<group>"; };
+		AD0E9B462F0A000000A5F1E9 /* EpisodesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpisodesViewController.swift; sourceTree = "<group>"; };
+		AD0E9B482F0A000000A5F1E9 /* MiniPlayerContainerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniPlayerContainerController.swift; sourceTree = "<group>"; };
+		AD0E9B4A2F0A000000A5F1E9 /* MiniPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniPlayerView.swift; sourceTree = "<group>"; };
+		AD0E9B4C2F0A000000A5F1E9 /* NowPlayingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingViewController.swift; sourceTree = "<group>"; };
+		AD0E9B4E2F0A000000A5F1E9 /* PlayPauseButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayPauseButton.swift; sourceTree = "<group>"; };
+		AD0E9B502F0A000000A5F1E9 /* TabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarController.swift; sourceTree = "<group>"; };
+		AD0E9B522F0A000000A5F1E9 /* UITableViewController+Loading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITableViewController+Loading.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -68,7 +100,9 @@
 		AD0E9B072F0A000000A5F1E9 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				AD0E9B342F0A000000A5F1E9 /* Episode.swift */,
 				AD0E9B032F0A000000A5F1E9 /* Reaction.swift */,
+				AD0E9B362F0A000000A5F1E9 /* Search.swift */,
 				AD0E9B052F0A000000A5F1E9 /* Sound.swift */,
 			);
 			path = Models;
@@ -78,8 +112,13 @@
 			isa = PBXGroup;
 			children = (
 				AD0E9B082F0A000000A5F1E9 /* APIClient.swift */,
+				AD0E9B382F0A000000A5F1E9 /* EpisodePlayer.swift */,
+				AD0E9B3A2F0A000000A5F1E9 /* EpisodeStore.swift */,
+				AD0E9B3C2F0A000000A5F1E9 /* FeedParser.swift */,
 				AD0E9B0A2F0A000000A5F1E9 /* PhotoLoader.swift */,
+				AD0E9B3E2F0A000000A5F1E9 /* PodcastClient.swift */,
 				AD0E9B0C2F0A000000A5F1E9 /* SoundPlayer.swift */,
+				AD0E9B402F0A000000A5F1E9 /* SystemControls.swift */,
 			);
 			path = Data;
 			sourceTree = "<group>";
@@ -87,6 +126,13 @@
 		AD0E9B1D2F0A000000A5F1E9 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				AD0E9B422F0A000000A5F1E9 /* EpisodeCell.swift */,
+				AD0E9B442F0A000000A5F1E9 /* EpisodeDescriptionViewController.swift */,
+				AD0E9B462F0A000000A5F1E9 /* EpisodesViewController.swift */,
+				AD0E9B482F0A000000A5F1E9 /* MiniPlayerContainerController.swift */,
+				AD0E9B4A2F0A000000A5F1E9 /* MiniPlayerView.swift */,
+				AD0E9B4C2F0A000000A5F1E9 /* NowPlayingViewController.swift */,
+				AD0E9B4E2F0A000000A5F1E9 /* PlayPauseButton.swift */,
 				AD0E9B0F2F0A000000A5F1E9 /* ReactionCell.swift */,
 				AD0E9B112F0A000000A5F1E9 /* ReactionViewController.swift */,
 				AD0E9B132F0A000000A5F1E9 /* ReactionsFooterView.swift */,
@@ -94,6 +140,8 @@
 				AD0E9B172F0A000000A5F1E9 /* SoundCell.swift */,
 				AD0E9B192F0A000000A5F1E9 /* SoundListViewController.swift */,
 				AD0E9B1B2F0A000000A5F1E9 /* SoundsViewController.swift */,
+				AD0E9B502F0A000000A5F1E9 /* TabBarController.swift */,
+				AD0E9B522F0A000000A5F1E9 /* UITableViewController+Loading.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -205,6 +253,22 @@
 				AD0E9B182F0A000000A5F1E9 /* SoundCell.swift in Sources */,
 				AD0E9B1A2F0A000000A5F1E9 /* SoundListViewController.swift in Sources */,
 				AD0E9B1C2F0A000000A5F1E9 /* SoundsViewController.swift in Sources */,
+				AD0E9B352F0A000000A5F1E9 /* Episode.swift in Sources */,
+				AD0E9B372F0A000000A5F1E9 /* Search.swift in Sources */,
+				AD0E9B392F0A000000A5F1E9 /* EpisodePlayer.swift in Sources */,
+				AD0E9B3B2F0A000000A5F1E9 /* EpisodeStore.swift in Sources */,
+				AD0E9B3D2F0A000000A5F1E9 /* FeedParser.swift in Sources */,
+				AD0E9B3F2F0A000000A5F1E9 /* PodcastClient.swift in Sources */,
+				AD0E9B412F0A000000A5F1E9 /* SystemControls.swift in Sources */,
+				AD0E9B432F0A000000A5F1E9 /* EpisodeCell.swift in Sources */,
+				AD0E9B452F0A000000A5F1E9 /* EpisodeDescriptionViewController.swift in Sources */,
+				AD0E9B472F0A000000A5F1E9 /* EpisodesViewController.swift in Sources */,
+				AD0E9B492F0A000000A5F1E9 /* MiniPlayerContainerController.swift in Sources */,
+				AD0E9B4B2F0A000000A5F1E9 /* MiniPlayerView.swift in Sources */,
+				AD0E9B4D2F0A000000A5F1E9 /* NowPlayingViewController.swift in Sources */,
+				AD0E9B4F2F0A000000A5F1E9 /* PlayPauseButton.swift in Sources */,
+				AD0E9B512F0A000000A5F1E9 /* TabBarController.swift in Sources */,
+				AD0E9B532F0A000000A5F1E9 /* UITableViewController+Loading.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

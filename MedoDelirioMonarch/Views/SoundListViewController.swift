@@ -38,28 +38,6 @@ class SoundListViewController: UITableViewController {
 
     // MARK: - Errors
 
-    /// An active search counts as a presented screen, so alerts have to go on top of it.
-    private func presentAlert(alert: UIAlertController) {
-        // Nobody is looking at this list right now.
-        guard view.window != nil else { return }
-
-        let presenter = presentedViewController as? UISearchController ?? self
-        if presenter.presentedViewController == nil {
-            presenter.presentViewController(alert, animated: true, completion: nil)
-        }
-    }
-
-    func showLoadingError(title: String, tryAgain: () -> Void, cancel: (() -> Void)? = nil) {
-        let alert = UIAlertController(
-            title: title,
-            message: "Verifique a sua conexão com a internet e tente novamente.",
-            preferredStyle: .Alert
-        )
-        alert.addAction(UIAlertAction(title: "Cancelar", style: .Cancel) { _ in cancel?() })
-        alert.addAction(UIAlertAction(title: "Tentar Novamente", style: .Default) { _ in tryAgain() })
-        presentAlert(alert)
-    }
-
     private func showPlaybackError(error: NSError) {
         var title = "Não Foi Possível Tocar a Vírgula"
         var message = "Verifique a sua conexão com a internet e tente novamente."

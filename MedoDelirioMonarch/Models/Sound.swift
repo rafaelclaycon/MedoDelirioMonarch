@@ -42,7 +42,7 @@ struct Sound {
         self.dateAdded = JSON["dateAdded"] as? String ?? ""
         self.duration = JSON["duration"] as? Double ?? 0
 
-        searchableText = Sound.foldedForSearch(title + "\n" + authorName)
+        searchableText = Search.fold(title + "\n" + authorName)
         sortableTitle = title.stringByFoldingWithOptions(.DiacriticInsensitiveSearch, locale: nil)
         sortableAuthorName = authorName.stringByFoldingWithOptions(.DiacriticInsensitiveSearch, locale: nil)
     }
@@ -52,19 +52,9 @@ struct Sound {
 
 extension Sound {
 
-    /// True when every word is in the title or in the author's name. The words come from `searchWords(_:)`.
+    /// True when every word is in the title or in the author's name. The words come from `Search.words(_:)`.
     func matches(words: [String]) -> Bool {
-        return !words.contains { (searchableText as NSString).rangeOfString($0, options: .LiteralSearch).location == NSNotFound }
-    }
-
-    static func searchWords(text: String) -> [String] {
-        return foldedForSearch(text)
-            .componentsSeparatedByCharactersInSet(.whitespaceAndNewlineCharacterSet())
-            .filter { !$0.isEmpty }
-    }
-
-    private static func foldedForSearch(text: String) -> String {
-        return text.stringByFoldingWithOptions([.CaseInsensitiveSearch, .DiacriticInsensitiveSearch], locale: nil)
+        return Search.text(searchableText, matches: words)
     }
 }
 

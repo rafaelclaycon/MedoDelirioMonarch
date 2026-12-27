@@ -8,14 +8,15 @@
         <!--Tab Bar Controller-->
         <scene sceneID="sCn-Mn-001">
             <objects>
-                <tabBarController id="tAb-Mn-001" sceneMemberID="viewController">
-                    <tabBar key="tabBar" contentMode="scaleToFill" id="tAb-Mn-002">
+                <tabBarController id="tAb-Mn-001" customClass="TabBarController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" translucent="NO" id="tAb-Mn-002">
                         <rect key="frame" x="0.0" y="0.0" width="320" height="49"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                     </tabBar>
                     <connections>
                         <segue destination="nAv-Vr-001" kind="relationship" relationship="viewControllers" id="tAb-Mn-003"/>
                         <segue destination="nAv-Rc-001" kind="relationship" relationship="viewControllers" id="tAb-Mn-004"/>
+                        <segue destination="nAv-Ep-001" kind="relationship" relationship="viewControllers" id="tAb-Mn-005"/>
                     </connections>
                 </tabBarController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="fRs-Mn-001" userLabel="First Responder" sceneMemberID="firstResponder"/>
@@ -42,7 +43,7 @@
         <!--Sounds View Controller-->
         <scene sceneID="sCn-Vr-002">
             <objects>
-                <tableViewController id="vRg-Vr-001" customClass="SoundsViewController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
+                <tableViewController id="vRg-Vr-001" extendedLayoutIncludesOpaqueBars="YES" customClass="SoundsViewController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
                     <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="vTb-Vr-002">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -87,7 +88,7 @@
         <!--Reactions View Controller-->
         <scene sceneID="sCn-Rc-002">
             <objects>
-                <collectionViewController id="rCs-Rc-001" customClass="ReactionsViewController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
+                <collectionViewController id="rCs-Rc-001" extendedLayoutIncludesOpaqueBars="YES" customClass="ReactionsViewController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
                     <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" id="rCl-Rc-002">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -116,7 +117,7 @@
         <!--Reaction View Controller-->
         <scene sceneID="sCn-Rc-003">
             <objects>
-                <tableViewController id="rCn-Rc-001" customClass="ReactionViewController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
+                <tableViewController id="rCn-Rc-001" extendedLayoutIncludesOpaqueBars="YES" customClass="ReactionViewController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
                     <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="rTb-Rc-002">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -132,8 +133,45 @@
             </objects>
             <point key="canvasLocation" x="2150" y="360"/>
         </scene>
+        <!--Episódios-->
+        <scene sceneID="sCn-Ep-001">
+            <objects>
+                <navigationController id="nAv-Ep-001" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Episódios" image="Episodes" id="nAv-Ep-004"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="nAv-Ep-002">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="ePs-Ep-001" kind="relationship" relationship="rootViewController" id="nAv-Ep-003"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fRs-Ep-001" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="750" y="1080"/>
+        </scene>
+        <!--Episodes View Controller-->
+        <scene sceneID="sCn-Ep-002">
+            <objects>
+                <tableViewController id="ePs-Ep-001" extendedLayoutIncludesOpaqueBars="YES" customClass="EpisodesViewController" customModule="MedoDelirioMonarch" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="eTb-Ep-002">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <connections>
+                            <outlet property="dataSource" destination="ePs-Ep-001" id="eTb-Ds-901"/>
+                            <outlet property="delegate" destination="ePs-Ep-001" id="eTb-Dl-902"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" title="Episódios" id="ePs-Ep-003"/>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fRs-Ep-002" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1450" y="1080"/>
+        </scene>
     </scenes>
     <resources>
+        <image name="Episodes" width="26" height="26"/>
         <image name="Reactions" width="26" height="26"/>
         <image name="Virgulas" width="26" height="26"/>
     </resources>

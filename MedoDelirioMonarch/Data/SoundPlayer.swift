@@ -73,6 +73,9 @@ final class SoundPlayer: NSObject, AVAudioPlayerDelegate {
                     let player = try AVAudioPlayer(data: audio)
                     player.delegate = self
                     self.player = player
+
+                    // Only now, so that a vírgula that isn't on the server doesn't interrupt the episode for nothing.
+                    EpisodePlayer.sharedPlayer.pause()
                     guard player.play() else {
                         throw NSError(domain: NSURLErrorDomain, code: NSURLErrorCannotDecodeContentData, userInfo: nil)
                     }

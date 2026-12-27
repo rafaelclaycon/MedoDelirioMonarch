@@ -42,18 +42,14 @@ final class ReactionViewController: SoundListViewController {
 
     private func loadSounds() {
         isLoading = true
-        let spinner = UIActivityIndicatorView(activityIndicatorStyle: .Gray)
-        spinner.startAnimating()
-        tableView.backgroundView = spinner
-        tableView.separatorStyle = .None
+        showSpinner()
 
         APIClient.sharedClient.getSounds(reaction: reaction) { [weak self] result in
             // Already went back to the grid.
             guard let screen = self where screen.navigationController != nil else { return }
 
             screen.isLoading = false
-            screen.tableView.backgroundView = nil
-            screen.tableView.separatorStyle = .SingleLine
+            screen.hideSpinner()
 
             switch result {
             case .Success(let sounds):

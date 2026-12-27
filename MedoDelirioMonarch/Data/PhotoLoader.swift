@@ -9,23 +9,32 @@
 import ImageIO
 import UIKit
 
-/// Gets the reactions' photos, made no larger than they need to be.
+/// Gets the reactions' photos and the episodes' covers, made no larger than they need to be.
 final class PhotoLoader {
 
     static let sharedLoader = PhotoLoader()
 
     private let memoryCache = NSCache()
 
+    func getPhoto(reaction: Reaction, completion: UIImage? -> Void) {
+        // Has the name of the original file, so that a reaction with a new photo downloads it.
+        let imageName = reaction.imageURL?.lastPathComponent ?? ""
+        getPhoto(reaction.imageURL, folder: "Reactions", cacheName: "\(reaction.id)-\(imageName).jpg", completion: completion)
+    }
+
+    /// Many episodes share the same cover, and it's only downloaded once.
+    func getCover(episode: Episode, completion: UIImage? -> Void) {
+        getPhoto(episode.imageURL, folder: "Podcast", cacheName: episode.imageURL?.lastPathComponent ?? "", completion: completion)
+    }
+
     /// Gives nil when the photo can't be downloaded or iOS can't read it. iOS 9 doesn't know WebP, for example.
     /// When the photo is already in memory, the completion runs right away. Otherwise, it runs on the main thread later.
-    func getPhoto(reaction: Reaction, completion: UIImage? -> Void) {
-        guard let imageURL = reaction.imageURL, imageName = imageURL.lastPathComponent else {
+    private func getPhoto(imageURL: NSURL?, folder: String, cacheName: String, completion: UIImage? -> Void) {
+        guard let imageURL = imageURL else {
             completion(nil)
             return
         }
 
-        // Has the name of the original file, so that a reaction with a new photo downloads it.
-        let cacheName = "\(reaction.id)-\(imageName).jpg"
         if let photo = memoryCache.objectForKey(cacheName) as? UIImage {
             completion(photo)
             return
@@ -44,7 +53,7 @@ final class PhotoLoader {
         }
 
         dispatch_async(dispatch_get_global_queue(QOS_CLASS_USER_INITIATED, 0)) {
-            let cacheURL = APIClient.cacheURL("Reactions", fileName: cacheName)
+            let cacheURL = APIClient.cacheURL(folder, fileName: cacheName)
             if let data = NSData(contentsOfURL: cacheURL), photo = PhotoLoader.photo(data, pixelWidth: pixelWidth) {
                 finish(photo)
                 return

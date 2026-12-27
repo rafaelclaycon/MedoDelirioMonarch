@@ -17,22 +17,18 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
         window?.tintColor = UIColor(red: 0.05, green: 0.6, blue: 0.24, alpha: 1)
 
-        // Vírgulas play even with the iPhone on silent.
+        // Vírgulas and episodes play even with the iPhone on silent.
         _ = try? AVAudioSession.sharedInstance().setCategory(AVAudioSessionCategoryPlayback)
 
-        NSNotificationCenter.defaultCenter().addObserver(
-            self,
-            selector: #selector(audioWasInterrupted),
-            name: AVAudioSessionInterruptionNotification,
-            object: nil
-        )
+        SystemControls.sharedControls.start()
         return true
     }
 
-    /// A phone call, for example.
-    @objc private func audioWasInterrupted() {
-        APIClient.onMainThread {
-            SoundPlayer.sharedPlayer.stop()
-        }
+    func applicationDidEnterBackground(application: UIApplication) {
+        EpisodePlayer.sharedPlayer.saveProgress()
+    }
+
+    func applicationWillTerminate(application: UIApplication) {
+        EpisodePlayer.sharedPlayer.saveProgress()
     }
 }

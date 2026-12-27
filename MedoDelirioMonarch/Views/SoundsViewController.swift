@@ -45,15 +45,11 @@ final class SoundsViewController: SoundListViewController, UISearchResultsUpdati
 
     private func loadSounds() {
         isLoading = true
-        let spinner = UIActivityIndicatorView(activityIndicatorStyle: .Gray)
-        spinner.startAnimating()
-        tableView.backgroundView = spinner
-        tableView.separatorStyle = .None
+        showSpinner()
 
         APIClient.sharedClient.getSounds { result in
             self.isLoading = false
-            self.tableView.backgroundView = nil
-            self.tableView.separatorStyle = .SingleLine
+            self.hideSpinner()
 
             switch result {
             case .Success(let sounds):
@@ -76,22 +72,10 @@ final class SoundsViewController: SoundListViewController, UISearchResultsUpdati
         // Still downloading, and that isn't the same as finding nothing.
         guard let sounds = sounds else { return }
 
-        let words = Sound.searchWords(searchController.searchBar.text ?? "")
+        let words = Search.words(searchController.searchBar.text ?? "")
         visibleSounds = words.isEmpty ? sounds : sounds.filter { $0.matches(words) }
         tableView.reloadData()
-
-        let foundNothing = visibleSounds.isEmpty
-        tableView.backgroundView = foundNothing ? noResultsLabel() : nil
-        tableView.separatorStyle = foundNothing ? .None : .SingleLine
-    }
-
-    private func noResultsLabel() -> UILabel {
-        let label = UILabel()
-        label.text = "Nenhum Resultado"
-        label.textAlignment = .Center
-        label.textColor = .grayColor()
-        label.font = .preferredFontForTextStyle(UIFontTextStyleTitle2)
-        return label
+        showNoResults(visibleSounds.isEmpty)
     }
 
     // MARK: - Sorting
